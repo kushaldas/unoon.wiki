@@ -7,6 +7,9 @@ Want a system which will notify the user for any process which will open/create 
 ## Main window
 
 
+![Main window](https://kushaldas.in/images/unoon/main_window_unoon.png)
+
+
 
 This is window the users can see after starting the application. We have a table widget, and three tabs to showcase existing processes. The first tab is for '''Current process''' which are not in a whitelist, any new process creating a network connection will show up here.
 
@@ -20,5 +23,17 @@ The third tab contains the similar information, but, for all the processes (whit
 
 ## Notification dialog
 
+![Notification dialog](https://kushaldas.in/images/unoon/notification_window1_unoon.png)
+
 Here we are showing the same  "Process full command line", "Process ID", "Parent ID", "TTY", "User", "CWD" for the new processes. 
+
+## All processes window
+
+Here the user will be able to see the current state (this needs manual refresh every time and I don't know where to put that button/menu to refresh) of the process.
+
+![All processes ](https://kushaldas.in/images/unoon/all_processes_window1_unoon.png)
+
+The process tree comes up in a tree view. Along with the existing information, we also have a list of open files, and all network connections from each process. The full command line argument is also a very big string, we have to show that too, that helps to identify the process properly.
+
+
 
