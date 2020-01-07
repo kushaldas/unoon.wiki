@@ -4,6 +4,8 @@ Welcome to the unoon wiki!
 
 Want a system which will notify the user for any process which will open/create a network connection, either locally or to a remote system. This will help to detect any malware connecting back to the C2 or reverse shell or a web shell.
 
+As you can see, the UI is really horrible right now, the goal is to make it better with help from you all.
+
 ## Main window
 
 
