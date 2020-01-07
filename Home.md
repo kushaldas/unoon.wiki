@@ -18,7 +18,7 @@ NOTE: always mark processes with full paths for security reason in the whitelist
 
 The third tab contains the similar information, but, for all the processes (whitelist or not) while the application is running.
 
-== Notification dialog ==
+## Notification dialog
 
 Here we are showing the same  "Process full command line", "Process ID", "Parent ID", "TTY", "User", "CWD" for the new processes. 
 
