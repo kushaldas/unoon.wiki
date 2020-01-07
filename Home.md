@@ -27,6 +27,8 @@ The third tab contains the similar information, but, for all the processes (whit
 
 Here we are showing the same  "Process full command line", "Process ID", "Parent ID", "TTY", "User", "CWD" for the new processes. 
 
+This dialog in future will also have a button/option to add the remote host blocked via firewall. This also means we will need a separate window/dialog to add/remove hosts from firewall blocking. 
+
 ## All processes window
 
 Here the user will be able to see the current state (this needs manual refresh every time and I don't know where to put that button/menu to refresh) of the process.
