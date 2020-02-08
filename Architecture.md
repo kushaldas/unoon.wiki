@@ -4,6 +4,18 @@
 
 We are using Linux `audit` subsystem to monitor the events in the system. The same golang code also monitors the network device for DNS calls, and stores them into `Redis`.
 
+## Things to monitor via auditd rules
+
+To learn about various events, read [this page](https://access.redhat.com/articles/4409591#audit-record-types-2).
+
+- [x] Network connect calls
+- [ ] Network listen calls
+- [ ] Network bind calls
+- [ ] `USER_START`
+- [ ] `USER_LOGIN`
+- [x] File/directory access monitoring
+
+
 ### Current things which can be improved (NO PLAN TO WORK ON IT RIGHT NOW)
 
 - [ ] Make the DNS recording system to a `AF_UNIX` socket based code, which will listen for IP address and return any given hostnames.
