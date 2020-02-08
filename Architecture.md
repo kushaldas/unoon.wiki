@@ -6,7 +6,7 @@ We are using Linux `audit` subsystem to monitor the events in the system. The sa
 
 ## Things to monitor via auditd rules
 
-To learn about various events, read [this page](https://access.redhat.com/articles/4409591#audit-record-types-2).
+To learn about various events, read [this page](https://access.redhat.com/articles/4409591#audit-record-types-2). Full list of events are [listed here](https://access.redhat.com/articles/4409591#audit-event-fields-1).
 
 - [x] Network connect calls
 - [ ] Network listen calls
