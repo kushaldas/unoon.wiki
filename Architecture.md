@@ -15,6 +15,8 @@ To learn about various events, read [this page](https://access.redhat.com/articl
 - [ ] `USER_LOGIN`
 - [x] File/directory access monitoring
 
+<https://github.com/Neo23x0/auditd/blob/master/audit.rules> has many interesting rules, we will have to go through those in future.
+
 
 ### Current things which can be improved (NO PLAN TO WORK ON IT RIGHT NOW)
 
