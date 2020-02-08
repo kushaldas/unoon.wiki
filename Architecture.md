@@ -1,5 +1,7 @@
 ## Current implementation using auditd
 
+![current implementation](https://github.com/kushaldas/unoon/raw/master/docs/unoon_arch.png)
+
 We are using Linux `audit` subsystem to monitor the events in the system. The same golang code also monitors the network device for DNS calls, and stores them into `Redis`.
 
 ### Current things which can be improved (NO PLAN TO WORK ON IT RIGHT NOW)
