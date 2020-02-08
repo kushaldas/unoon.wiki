@@ -1,0 +1,10 @@
+## Current implementation using auditd
+
+We are using Linux `audit` subsystem to monitor the events in the system. The same golang code also monitors the network device for DNS calls, and stores them into `Redis`.
+
+## Current things which can be improved
+
+- [ ] Make the DNS recording system to a `AF_UNIX` socket based code, which will listen for IP address and return any given hostnames.
+- [ ] After doing the same, we can use `audisp socket plugin`, and keep `auditd` running. Then in the desktop we can monitor the events directly in Python via reading that socket in another thread. I have the example code ready.
+
+If we implement both of the above, then we will be able to remove `Redis` from the implementation. But, for now, we can keep using Redis, this is not adding much over head.
