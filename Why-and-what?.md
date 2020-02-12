@@ -25,7 +25,7 @@ For journalists or activists, they can monitor a whole directory containing spec
 
 ### Changing user 
 
-The system will monitor anytime a command will execute via a different user, think for every `sudo` or `su` calls. 
+The system will monitor anytime a command will execute via a different user, think for every `sudo` or `su` calls. This also includes any user login.
 
 ### Monitor particular commands
 
